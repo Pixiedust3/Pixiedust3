@@ -13,7 +13,6 @@ I'm a software engineer who spends most of my time building projects or reading 
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/sirusbutdiff/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:abhitml4@gmail.com) 
 
 ### 💻 Tech Stack
-## 💻 Tech Stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=cpp,c,rust,py,haskell,cmake,qt,threejs,git,github,gitlab,grafana,raspberrypi&perline=7&theme=dark" width="520" alt="C++, C, Rust, Python, Haskell, CMake, Qt, Three.js, Git, GitHub, GitLab, Grafana, Raspberry Pi" />
